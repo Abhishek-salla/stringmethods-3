@@ -1,0 +1,58 @@
+# 1. Function to count vowels
+def count_vowels(text):
+    vowels = "aeiouAEIOU"
+    count = 0
+    for char in text:
+        if char in vowels:
+            count += 1
+    return count
+
+
+# 2. Function to reverse a string using slicing
+def reverse_string(text):
+    return text[::-1]
+
+
+# 3. Function to find a substring
+def find_substring(main_string, substring):
+    return main_string.find(substring)
+
+
+# 4. Function to format a string with leading zeros
+def format_string(text, length):
+    return text.zfill(length)
+
+# Testing count_vowels
+
+print("Testing count_vowels()")
+print(count_vowels("Hello"))          # 2
+print(count_vowels("Python"))         # 1
+print(count_vowels("Artificial"))     # 5
+
+print()
+
+# Testing reverse_string
+
+print("Testing reverse_string()")
+print(reverse_string("Hello"))        # olleH
+print(reverse_string("Python"))       # nohtyP
+print(reverse_string("OpenAI"))       # IAnepO
+
+print()
+
+
+# Testing find_substring
+
+print("Testing find_substring()")
+print(find_substring("Hello World", "World"))    # 6
+print(find_substring("Python Programming", "gram"))  # 10
+print(find_substring("Artificial Intelligence", "Data"))  # -1
+
+print()
+
+# Testing format_string
+
+print("Testing format_string()")
+print(format_string("123", 5))        
+print(format_string("45", 4))        
+print(format_string("7890", 6))       
